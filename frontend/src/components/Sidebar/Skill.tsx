@@ -1,7 +1,7 @@
 import { FC } from 'react';
 
 interface Skill {
-    skill: {}
+    skill: string
 }
 
 const Skill: FC<Skill> = ({ skill }: Skill): JSX.Element => {

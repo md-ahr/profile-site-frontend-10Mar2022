@@ -1,0 +1,2 @@
+- For vulnerable transitive dependencies, prefers fixing the root cause: trace the parent package and update it (or drop the unused package) rather than reaching for npm overrides; only replace the feature or force an override if the parent is abandoned and the override is provably safe. Confidence: 0.6
+- Expects dependency upgrades to be verified by actually compiling and exercising the touched code paths (not just installing), e.g. build plus integration tests against a local/stubbed backend. Confidence: 0.5
